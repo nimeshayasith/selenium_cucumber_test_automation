@@ -1,0 +1,5 @@
+com\automation\hooks\Hooks.class
+com\automation\runners\TestRunner.class
+com\automation\pages\LoginPage.class
+com\automation\utilities\DriverManager.class
+com\automation\stepdefinitions\LoginSteps.class
